@@ -1,0 +1,22 @@
+
+> avenir-frontend@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+  - Experiments (use with caution):
+    · typedRoutes
+
+ ✓ Starting...
+ ✓ Ready in 7.1s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 611ms (73 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 6.4s (1570 modules)
+ GET / 200 in 7683ms
+ GET / 200 in 116ms
+ ○ Compiling /auth/login ...
+ ✓ Compiled /auth/login in 6.1s (1590 modules)
+ ✓ Compiled in 1349ms (795 modules)
+ ○ Compiling /auth/signup ...
+ ✓ Compiled /auth/signup in 1526ms (1582 modules)

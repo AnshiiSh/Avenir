@@ -1,0 +1,12 @@
+INFO:     127.0.0.1:49717 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58742 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62055 - "OPTIONS /data/skill-demands HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62055 - "GET /data/skill-demands HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57738 - "OPTIONS /data/skill-demands HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57738 - "GET /data/skill-demands HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58782 - "OPTIONS /data/skill-demands HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58782 - "GET /data/skill-demands HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52053 - "OPTIONS /data/skill-demands HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52053 - "GET /data/skill-demands HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53550 - "OPTIONS /data/skill-demands HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53550 - "GET /data/skill-demands HTTP/1.1" 200 OK

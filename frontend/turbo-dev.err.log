@@ -1,0 +1,19 @@
+ ⨯ You are using configuration and/or tools that are not yet
+supported by Next.js with Turbopack:
+
+
+- Unsupported Next.js configuration option(s) (next.config.js)
+  To use Turbopack, remove the following configuration options:
+    - experimental.typedRoutes
+
+
+If you cannot make the changes above, but still want to try out
+Next.js with Turbopack, create the Next.js playground app
+by running the following commands:
+
+  npx create-next-app --example with-turbopack with-turbopack-app
+  cd with-turbopack-app
+  npm run dev
+        
+ ⚠ Learn more about Next.js and Turbopack: https://nextjs.link/with-turbopack
+

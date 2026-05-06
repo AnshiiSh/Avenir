@@ -1,0 +1,19 @@
+
+> avenir-frontend@0.1.0 dev
+> next dev --turbo --port 3011
+
+  ▲ Next.js 14.2.5 (turbo)
+  - Local:        http://localhost:3011
+
+ ✓ Starting...
+Creating turbopack project {
+  dir: 'C:\\Users\\anshi\\OneDrive\\Desktop\\Avenir\\frontend',
+  testMode: true
+}
+ ✓ Compiled in 782ms
+ ✓ Ready in 7.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 13s
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 3.4s
+ GET / 500 in 18208ms

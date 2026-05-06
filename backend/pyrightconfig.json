@@ -1,0 +1,16 @@
+﻿{
+  "venvPath": "..",
+  "venv": ".venv314",
+  "include": [
+    "app",
+    "tests"
+  ],
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": [
+        "."
+      ]
+    }
+  ]
+}

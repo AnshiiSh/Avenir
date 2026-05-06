@@ -1,0 +1,275 @@
+﻿/* ---------------------------------------------------------
+   Dashboard - Hero, Stat Cards, Detail Cards
+   --------------------------------------------------------- */
+
+.dash-hero {
+  background:
+    radial-gradient(circle at 14% 14%, rgba(56, 189, 248, 0.45), transparent 30%),
+    radial-gradient(circle at 92% 18%, rgba(129, 140, 248, 0.35), transparent 28%),
+    linear-gradient(132deg, #1d4ed8 0%, #1e3a8a 50%, #0f172a 100%);
+  box-shadow:
+    0 24px 60px -20px rgba(29, 78, 216, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.dash-hero-glow {
+  pointer-events: none;
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(60px);
+  opacity: 0.25;
+  animation: hero-float 8s ease-in-out infinite alternate;
+}
+
+.dash-hero-glow-1 {
+  width: 22rem;
+  height: 22rem;
+  top: -8rem;
+  left: -6rem;
+  background: #93c5fd;
+}
+
+.dash-hero-glow-2 {
+  width: 18rem;
+  height: 18rem;
+  bottom: -6rem;
+  right: -4rem;
+  background: #a5b4fc;
+  animation-delay: -4s;
+}
+
+@keyframes hero-float {
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+
+  to {
+    transform: translate(12px, -8px) scale(1.08);
+  }
+}
+
+.dash-input {
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.dash-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.dash-input:focus {
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.35);
+}
+
+.dash-edit-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  padding: 0.5rem 0.875rem;
+  font-size: 0.813rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.dash-edit-hero-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+.dash-save-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border-radius: 0.5rem;
+  background: rgba(52, 211, 153, 0.25);
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  color: #6ee7b7;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.813rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+
+.dash-save-btn:hover {
+  background: rgba(52, 211, 153, 0.35);
+}
+
+.dash-save-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dash-cancel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border-radius: 0.5rem;
+  background: rgba(248, 113, 113, 0.2);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  color: #fca5a5;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.813rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+
+.dash-cancel-btn:hover {
+  background: rgba(248, 113, 113, 0.3);
+}
+
+.stat-card {
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 20px 50px -16px rgba(15, 23, 42, 0.28),
+    0 0 0 1px var(--card-hover-border);
+}
+
+.detail-card {
+  border-radius: 1rem;
+  border: 1px solid var(--panel-border);
+  background-color: var(--panel-bg);
+  box-shadow: var(--panel-shadow);
+  padding: 1.5rem;
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 180ms ease;
+}
+
+.detail-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 44px -22px rgba(30, 41, 59, 0.35);
+  border-color: var(--card-hover-border);
+}
+
+:root[data-theme="dark"] .detail-card {
+  background-color: rgba(11, 18, 32, 0.85);
+}
+
+.detail-edit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--button-secondary-border);
+  background: var(--button-secondary-bg);
+  color: var(--button-secondary-text);
+  padding: 0.35rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.detail-edit-btn:hover {
+  background: var(--button-secondary-hover-bg);
+  transform: translateY(-1px);
+}
+
+.detail-empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 2px dashed var(--panel-border);
+  padding: 2rem;
+  color: var(--muted-text);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: border-color 180ms ease, color 180ms ease, background 180ms ease;
+}
+
+.detail-empty-state:hover {
+  border-color: var(--card-hover-border);
+  color: var(--text);
+  background: rgba(99, 102, 241, 0.04);
+}
+
+.detail-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text);
+  background: rgba(99, 102, 241, 0.03);
+  border: 1px solid transparent;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.detail-item:hover {
+  background: rgba(99, 102, 241, 0.07);
+  border-color: var(--card-hover-border);
+}
+
+.detail-bullet {
+  flex-shrink: 0;
+  margin-top: 0.45rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+}
+
+:root[data-theme="dark"] .bg-violet-100 {
+  background-color: rgba(139, 92, 246, 0.18) !important;
+}
+
+:root[data-theme="dark"] .text-violet-600 {
+  color: #a78bfa !important;
+}
+
+:root[data-theme="dark"] .bg-blue-100 {
+  background-color: rgba(59, 130, 246, 0.18) !important;
+}
+
+:root[data-theme="dark"] .text-blue-600 {
+  color: #93c5fd !important;
+}
+
+:root[data-theme="dark"] .bg-amber-100 {
+  background-color: rgba(245, 158, 11, 0.18) !important;
+}
+
+:root[data-theme="dark"] .text-amber-600 {
+  color: #fbbf24 !important;
+}
+
+:root[data-theme="dark"] .bg-emerald-100 {
+  background-color: rgba(52, 211, 153, 0.18) !important;
+}
+
+:root[data-theme="dark"] .text-emerald-600 {
+  color: #6ee7b7 !important;
+}
+
+

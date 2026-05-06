@@ -1,0 +1,68 @@
+ ⨯ Error: failed to convert rope into string
+
+Caused by:
+- invalid utf-8 sequence of 1 bytes from index 75
+
+Debug info:
+- Execution of get_written_endpoint_with_issues failed
+- Execution of <AppEndpoint as Endpoint>::write_to_disk failed
+- Execution of Project::emit_all_output_assets failed
+- Execution of VersionedContentMap::insert_output_assets failed
+- Execution of all_assets_from_entries failed
+- Execution of AppEndpointOutput::output_assets failed
+- Execution of AppEndpoint::output failed
+- Execution of get_app_client_references_chunks failed
+- Execution of <BrowserChunkingContext as ChunkingContext>::chunk_group failed
+- Execution of graph_node_to_referenced_nodes_with_available_chunk_items failed
+- Execution of graph_node_to_referenced_nodes failed
+- Execution of <CssModuleAsset as Module>::references failed
+- Execution of parse_css failed
+- Execution of <PostCssTransformedAsset as Asset>::content failed
+- Execution of PostCssTransformedAsset::process failed
+- failed to convert rope into string
+- invalid utf-8 sequence of 1 bytes from index 75
+    at withErrorCause (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\build\swc\index.js:413:19)
+    at async EndpointImpl.writeToDisk (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\build\swc\index.js:596:20)
+    at async handleRouteType (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\dev\turbopack-utils.js:354:41)
+    at async Object.ensurePage (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\dev\hot-reloader-turbopack.js:647:17)
+    at async DevBundlerService.ensurePage (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\lib\dev-bundler-service.js:18:20)
+    at async DevServer.ensurePage (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\dev\next-dev-server.js:551:9)
+    at async Object.ensure (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\dev\next-dev-server.js:169:17)
+    at async DevRouteMatcherManager.matchAll (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\future\route-matcher-managers\dev-route-matcher-manager.js:96:13)
+    at async DevRouteMatcherManager.match (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\future\route-matcher-managers\default-route-matcher-manager.js:155:26)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\next-server.js:228:31)
+    at async DevServer.handleRequestImpl (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\base-server.js:816:17)
+    at async C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\lib\router-server.js:174:21)
+    at async handleRequest (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\lib\router-server.js:353:24)
+    at async requestHandlerImpl (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\lib\router-server.js:377:13)
+    at async Server.requestListener (C:\Users\anshi\OneDrive\Desktop\Avenir\frontend\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  [cause]: [Error: failed to convert rope into string
+  
+  Caused by:
+  - invalid utf-8 sequence of 1 bytes from index 75
+  
+  Debug info:
+  - Execution of get_written_endpoint_with_issues failed
+  - Execution of <AppEndpoint as Endpoint>::write_to_disk failed
+  - Execution of Project::emit_all_output_assets failed
+  - Execution of VersionedContentMap::insert_output_assets failed
+  - Execution of all_assets_from_entries failed
+  - Execution of AppEndpointOutput::output_assets failed
+  - Execution of AppEndpoint::output failed
+  - Execution of get_app_client_references_chunks failed
+  - Execution of <BrowserChunkingContext as ChunkingContext>::chunk_group failed
+  - Execution of graph_node_to_referenced_nodes_with_available_chunk_items failed
+  - Execution of graph_node_to_referenced_nodes failed
+  - Execution of <CssModuleAsset as Module>::references failed
+  - Execution of parse_css failed
+  - Execution of <PostCssTransformedAsset as Asset>::content failed
+  - Execution of PostCssTransformedAsset::process failed
+  - failed to convert rope into string
+  - invalid utf-8 sequence of 1 bytes from index 75] {
+    code: 'GenericFailure'
+  }
+}
+npm error A complete log of this run can be found in: C:\Users\anshi\AppData\Local\npm-cache\_logs\2026-03-30T10_07_38_350Z-debug-0.log

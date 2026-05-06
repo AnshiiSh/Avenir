@@ -1,0 +1,159 @@
+/* [project]/app/styles/auth-otp.css [app-client] (css) */
+.captcha-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: .5rem 0;
+  transform: scale(.95);
+  transform-origin: center;
+}
+
+.otp-section {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  padding: 1rem 1.125rem;
+  border-radius: .75rem;
+  border: 1px solid #6366f126;
+  background: linear-gradient(135deg, #6366f10a, #3b82f608);
+}
+
+:root[data-theme="dark"] .otp-section {
+  border-color: #818cf833;
+  background: linear-gradient(135deg, #6366f114, #3b82f60f);
+}
+
+.otp-header {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.otp-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: .5rem;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: #fff;
+  font-size: .875rem;
+}
+
+.otp-title {
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.otp-subtitle {
+  font-size: .75rem;
+  color: var(--muted-text);
+}
+
+.otp-input-group {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+}
+
+.otp-input-group .input {
+  letter-spacing: .35em;
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 700;
+  font-family: JetBrains Mono, Fira Code, monospace;
+}
+
+.otp-send-btn {
+  flex-shrink: 0;
+  border-radius: .5rem;
+  border: 1px solid #6366f14d;
+  background: linear-gradient(135deg, #6366f11f, #3b82f614);
+  color: #4f46e5;
+  padding: .5rem .875rem;
+  font-size: .75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  cursor: pointer;
+  transition: background .18s, transform .18s, box-shadow .18s;
+  white-space: nowrap;
+}
+
+.otp-send-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #6366f138, #3b82f626);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px -4px #6366f159;
+}
+
+.otp-send-btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+:root[data-theme="dark"] .otp-send-btn {
+  color: #a5b4fc;
+  border-color: #818cf84d;
+  background: linear-gradient(135deg, #6366f133, #3b82f61f);
+}
+
+.otp-verify-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  font-size: .75rem;
+  font-weight: 600;
+  padding: .25rem .625rem;
+  border-radius: 999px;
+  animation: .28s cubic-bezier(.21, 1.02, .73, 1) forwards badge-pop;
+}
+
+.otp-verify-badge-success {
+  background: #22c55e26;
+  color: #16a34a;
+  border: 1px solid #22c55e40;
+}
+
+.otp-verify-badge-pending {
+  background: #f59e0b1f;
+  color: #d97706;
+  border: 1px solid #f59e0b33;
+}
+
+:root[data-theme="dark"] .otp-verify-badge-success {
+  color: #4ade80;
+}
+
+:root[data-theme="dark"] .otp-verify-badge-pending {
+  color: #fbbf24;
+}
+
+@keyframes badge-pop {
+  from {
+    opacity: 0;
+    transform: scale(.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.phone-input-group {
+  display: flex;
+  gap: .5rem;
+  align-items: flex-end;
+}
+
+.phone-input-group .country-code {
+  flex-shrink: 0;
+  width: 5rem;
+}
+
+.phone-input-group .phone-number {
+  flex: 1;
+}
+
+/*# sourceMappingURL=app_styles_auth-otp_b52d8e.css.map*/

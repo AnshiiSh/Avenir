@@ -1,0 +1,3 @@
+thread 'tokio-runtime-worker' panicked at C:\Users\Administrator\.cargo\git\checkouts\turbo-df7a549334890fa5\385f270\crates\turbopack-css\src\process.rs:439:22:
+internal error: entered unreachable code: this case should be filtered out while parsing
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
