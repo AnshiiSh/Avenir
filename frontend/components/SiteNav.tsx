@@ -20,8 +20,8 @@ const THEME_KEY = "avenir_theme";
 
 export default function SiteNav() {
   const pathname = usePathname();
-  const [loggedIn, setLoggedIn] = useState(isLoggedIn());
-  const [guestMode, setGuestMode] = useState(isGuestMode());
+  const [loggedIn, setLoggedIn] = useState(false);
+  const [guestMode, setGuestMode] = useState(false);
   const [theme, setTheme] = useState<ThemeMode>("light");
 
   const links = useMemo(() => {
@@ -42,6 +42,7 @@ export default function SiteNav() {
       setGuestMode(isGuestMode());
     }
 
+    syncAuthState();
     window.addEventListener("avenir:auth-changed", syncAuthState);
     window.addEventListener("storage", syncAuthState);
     return () => {
